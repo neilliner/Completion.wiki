@@ -2,6 +2,8 @@
 
 # Mandala
 
+### Symmetrical multiplayer mandala
+
 Soundcloud<br />
 Random<br />
 Particles<br />
