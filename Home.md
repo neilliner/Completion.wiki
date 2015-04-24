@@ -1,4 +1,4 @@
-Gen Art Final Project :: Completion
+Gen Art Final Project | Completion
 
 Mandala
 
