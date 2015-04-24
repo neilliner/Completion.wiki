@@ -1,6 +1,6 @@
 ### Gen Art Final Project | Completion
 
-# ### Mandala
+# Mandala
 
 Soundcloud<br />
 Random<br />
