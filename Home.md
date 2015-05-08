@@ -11,12 +11,10 @@ The purpose of this project is to involve users in the meditative creation, comp
 Research
 
 The technology we will be implementing will be 
-*THREE.js
-*sound cloud api
-*TWEEN
-*p5.js(load audio)
-*node.js
-*socket.io
+* THREE.js
+* sound cloud api
+* TWEEN
+
 *screenshot- share to Facebook  
 
 * Our target audience is anyone with an interest in interactive art and mutual creation.
